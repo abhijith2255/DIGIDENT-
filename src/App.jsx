@@ -8,6 +8,7 @@ import About from './components/About.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import WhatsAppFloat from './components/WhatsAppFloat.jsx'
+import ScrollFX from './components/ScrollFX.jsx'
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
       </main>
       <Footer />
       <WhatsAppFloat />
+      <ScrollFX />
     </>
   )
 }

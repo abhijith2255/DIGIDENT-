@@ -4,7 +4,6 @@ import { TOOTH_PATH, ChevronRight } from './Icons.jsx'
 
 export default function Courses() {
   const head = useReveal()
-  const grid = useReveal()
   return (
     <section id="courses" className="sec bd" style={{ overflow: 'hidden' }}>
       <div className="blob" style={{ top: 0, right: 0, width: 400, height: 400, background: 'rgba(239,68,68,.05)', filter: 'blur(100px)' }} />
@@ -13,9 +12,9 @@ export default function Courses() {
           <h2>Expertise Across Digital Dentistry</h2>
           <p>From intraoral scanning to full-arch implant design, learn the complete digital workflow with real cases.</p>
         </div>
-        <div className="grid3 reveal" ref={grid}>
+        <div className="grid3">
           {COURSES.map(([title, desc, img]) => (
-            <div className="card" key={title}>
+            <div className="card sr" key={title}>
               <div className="cbg">
                 {img ? (
                   <img src={img} alt={title} loading="lazy" />

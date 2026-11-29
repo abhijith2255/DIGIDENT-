@@ -7,7 +7,7 @@ export default function About() {
     <section id="about" className="about">
       <div className="about-box reveal" ref={a}>
         <div className="about-img">
-          <img src="/images/classroom.webp" alt="Students learning digital dentistry with an instructor" loading="lazy" />
+          <img data-parallax src="/images/classroom.webp" alt="Students learning digital dentistry with an instructor" loading="lazy" />
         </div>
         <div className="about-txt">
           <div className="gl"><Globe size={24} /></div>

@@ -13,7 +13,7 @@ export default function WhyUs() {
           <p className="lead">We don't just teach software; we train you to be job-ready in a modern digital dental lab or clinic.</p>
           <div className="feats">
             {FEATURES.map(([t, d]) => (
-              <div className="feat" key={t}>
+              <div className="feat sr" key={t}>
                 <div className="tick"><CircleCheck size={16} /></div>
                 <div><h4>{t}</h4><p>{d}</p></div>
               </div>
@@ -22,7 +22,7 @@ export default function WhyUs() {
         </div>
         <div className="reveal" ref={b}>
           <div className="visual">
-            <img src="/images/about.webp" alt="Students learning digital dentistry with a 3D tooth hologram" loading="lazy" />
+            <img data-parallax src="/images/about.webp" alt="Students learning digital dentistry with a 3D tooth hologram" loading="lazy" />
           </div>
           <div className="glass">
             <div className="icon-c"><GradCap /></div>

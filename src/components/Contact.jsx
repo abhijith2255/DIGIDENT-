@@ -24,19 +24,19 @@ export default function Contact() {
             <h2>Start Your Journey Today.</h2>
             <p className="lead" style={{ marginBottom: 40 }}>DM us for course details, batch dates and fees, or message directly on WhatsApp.</p>
             <div className="cinfo">
-              <a className="ci" href={`mailto:${SITE.email}`}>
+              <a className="ci sr" href={`mailto:${SITE.email}`}>
                 <div className="ic"><Mail /></div>
                 <div><small>Email Us</small><span>{SITE.email}</span></div>
               </a>
-              <a className="ci" href={`tel:+${SITE.phone2}`}>
+              <a className="ci sr" href={`tel:+${SITE.phone2}`}>
                 <div className="ic"><Phone /></div>
                 <div><small>Call Us</small><span>{SITE.phone2Display}</span></div>
               </a>
-              <a className="ci" href={`https://wa.me/${SITE.whatsapp}`}>
+              <a className="ci sr" href={`https://wa.me/${SITE.whatsapp}`}>
                 <div className="ic wa"><WhatsApp /></div>
                 <div><small>WhatsApp Support</small><span>{SITE.whatsappDisplay}</span></div>
               </a>
-              <div className="ci">
+              <div className="ci sr">
                 <div className="ic"><MapPin /></div>
                 <div><small>Location</small><span>{SITE.location}</span></div>
               </div>
