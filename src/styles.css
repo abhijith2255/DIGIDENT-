@@ -316,34 +316,23 @@ body.ready .wa-float{animation-play-state:running;animation-delay:.6s}
 @media(max-width:520px){.wa-float{right:14px;bottom:14px}.wa-btn{width:56px;height:56px}.wa-tip{display:none}}
 @media(prefers-reduced-motion:reduce){.wa-pulse{animation:none}.wa-float{animation:none;opacity:1;transform:none}}
 
-/* footer - mobile layout */
+/* footer - mobile layout: Courses | Company side by side, brand & contact full width */
 @media(max-width:767px){
   .f-cta{margin:48px 0 40px;padding:28px 24px;border-radius:24px;gap:20px;align-items:stretch}
   .f-cta h3{font-size:24px}
   .f-cta p{font-size:14px}
   .f-cta .btn-red{width:100%}
-  .fgrid{grid-template-columns:1fr .85fr 1.5fr;gap:32px 12px;padding-bottom:32px}
-  .fgrid>div:first-child{grid-column:1/-1}
+  .fgrid{grid-template-columns:1fr 1fr;gap:36px 20px;padding-bottom:36px}
+  .fgrid>div:first-child,.fgrid>div:last-child{grid-column:1/-1}
   footer .logo{margin-bottom:16px}
   footer p{max-width:none;margin-bottom:20px}
   footer h4{margin-bottom:16px}
   footer li{margin-bottom:10px}
+  footer li a:hover{transform:none}
   .f-contact li{margin-bottom:14px}
   .f-mark{margin-top:8px}
-  .copy{gap:12px;padding:20px 0 96px;text-align:center}
+  .copy{gap:12px;padding:20px 0 24px;text-align:center}
 }
-
-/* footer - mobile: Courses | Company | Contact in one row */
-@media(max-width:767px){
-  footer h4{font-size:11px;letter-spacing:.1em;margin-bottom:14px;gap:6px}
-  footer h4:before{width:10px}
-  footer li{font-size:12.5px;line-height:1.45;margin-bottom:10px}
-  footer li a:hover{transform:none}
-  .f-contact li{gap:0;margin-bottom:10px}
-  .f-contact li svg{display:none}
-  .f-contact li a,.f-contact li span{overflow-wrap:anywhere}
-}
-@media(max-width:767px){.f-contact li{font-size:12px}}
 
 /* logo tagline - width matched to the DIGIDENT wordmark */
 .logo-text{display:inline-flex;flex-direction:column;align-items:flex-start;font-size:26px;line-height:1;width:max-content}
