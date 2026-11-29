@@ -7,13 +7,19 @@ export default function Contact() {
   const a = useReveal()
   const [form, setForm] = useState({ fn: '', ln: '', ph: '', ty: ENQUIRY_TYPES[0], ms: '' })
   const [link, setLink] = useState(null)
+  const [opened, setOpened] = useState(false)
 
   const set = (k) => (e) => setForm({ ...form, [k]: e.target.value })
 
   const submit = (e) => {
     e.preventDefault()
     const text = `Hi ${SITE.name}, I am ${form.fn} ${form.ln}. Phone: ${form.ph}. Enquiry: ${form.ty}. ${form.ms}`
-    setLink(`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`)
+    const url = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`
+    setLink(url)
+    // Open WhatsApp right away (this runs inside the click, so popup blockers allow it)
+    const w = window.open(url, '_blank')
+    if (w) w.opener = null
+    setOpened(!!w)
   }
 
   return (
@@ -58,8 +64,17 @@ export default function Contact() {
             <button className="btn-red" type="submit">Send Enquiry <Send size={16} /></button>
             {link && (
               <div id="sent">
-                Almost done!{' '}
-                <a href={link} target="_blank" rel="noreferrer">Tap here to send this on WhatsApp →</a>
+                {opened ? (
+                  <>
+                    WhatsApp opened with your enquiry. Press <b>Send</b> there to deliver it.{' '}
+                    <a href={link} target="_blank" rel="noreferrer">Didn't open? Tap here →</a>
+                  </>
+                ) : (
+                  <>
+                    Almost done!{' '}
+                    <a href={link} target="_blank" rel="noreferrer">Tap here to send this on WhatsApp →</a>
+                  </>
+                )}
               </div>
             )}
           </form>
