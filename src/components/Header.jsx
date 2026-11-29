@@ -13,7 +13,6 @@ export default function Header() {
           <a href="#contact">Contact Us</a>
           <a href="#contact" className="pill">Enquire Now</a>
         </div>
-        <a href="#contact" className="menu-btn" aria-label="Contact">✉</a>
       </div>
     </header>
   )

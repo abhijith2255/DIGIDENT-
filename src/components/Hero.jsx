@@ -84,6 +84,9 @@ export default function Hero() {
           <a href="#contact" className="btn-red">Enquire About Courses <ArrowRight size={16} /></a>
           <a href="#courses" className="btn-ghost">View Courses</a>
         </div>
+        <div className="hero-pic a-up" style={{ '--d': '1.05s' }}>
+          <img src="/images/hero-bg.png" alt="Digital dentistry CAD/CAM workspace" />
+        </div>
         <div className="stat-row">
           <div className="stat a a-up" style={{ '--d': '1.15s' }}><Wrench /><div><small>Workshops</small><b>Hands-on</b></div></div>
           <div className="stat b a-up" style={{ '--d': '1.3s' }}><GradCap /><div><small>Certified</small><b>Course Certificate</b></div></div>
