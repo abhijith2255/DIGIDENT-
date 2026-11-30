@@ -18,7 +18,6 @@ export default function Footer() {
         <div className="fgrid">
           <div>
             <a href="#top" className="logo brand">
-              <img className="logo-img" src="/images/logo.png" alt="" width="49" height="48" />
               <span className="logo-word">DIGI<b>DENT</b></span>
           <span className="brand-sub">Design Center</span>
             </a>

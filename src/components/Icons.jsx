@@ -1,7 +1,7 @@
 export const TOOTH_PATH =
   'M32 8c-6-5-18-4-20 8-1 8 3 12 4 20 1 8 3 20 8 20 4 0 4-12 8-12s4 12 8 12c5 0 7-12 8-20 1-8 5-12 4-20-2-12-14-13-20-8z'
 
-export function Tooth({ size = 64, stroke = '#e5323f', width = 2.5 }) {
+export function Tooth({ size = 64, stroke = '#3b82f6', width = 2.5 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 64 64">
       <path d={TOOTH_PATH} fill="none" stroke={stroke} strokeWidth={width} strokeLinejoin="round" />
