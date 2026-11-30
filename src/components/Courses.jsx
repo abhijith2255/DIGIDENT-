@@ -1,4 +1,4 @@
-import { COURSES } from '../data.js'
+import { SERVICES } from '../data.js'
 import { useReveal } from '../hooks.js'
 import { TOOTH_PATH, ChevronRight } from './Icons.jsx'
 
@@ -9,11 +9,11 @@ export default function Courses() {
       <div className="blob" style={{ top: 0, right: 0, width: 400, height: 400, background: 'rgba(239,68,68,.05)', filter: 'blur(100px)' }} />
       <div className="wrap" style={{ position: 'relative', zIndex: 10 }}>
         <div className="head reveal" ref={head}>
-          <h2>Expertise Across Digital Dentistry</h2>
-          <p>From intraoral scanning to full-arch implant design, learn the complete digital workflow with real cases.</p>
+          <h2>Expertise Across All Indications</h2>
+          <p>From single crowns to complex full-arch rehabilitations, our design team covers every indication with precision.</p>
         </div>
         <div className="grid3">
-          {COURSES.map(([title, desc, img]) => (
+          {SERVICES.map(([title, desc, img]) => (
             <div className="card sr" key={title}>
               <div className="cbg">
                 {img ? (

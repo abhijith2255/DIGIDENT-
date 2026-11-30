@@ -7,7 +7,6 @@ import Workflow from './components/Workflow.jsx'
 import About from './components/About.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
-import WhatsAppFloat from './components/WhatsAppFloat.jsx'
 import ScrollFX from './components/ScrollFX.jsx'
 
 export default function App() {
@@ -25,7 +24,6 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
-      <WhatsAppFloat />
       <ScrollFX />
     </>
   )

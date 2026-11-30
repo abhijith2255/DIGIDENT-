@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef } from 'react'
-import { ArrowRight, Wrench, GradCap, Briefcase } from './Icons.jsx'
+import { ArrowRight, Clock } from './Icons.jsx'
+import { HERO_STATS } from '../data.js'
 
 export default function Hero() {
   const bg = useRef(null)
@@ -70,24 +71,27 @@ export default function Hero() {
         </div>
       </div>
       <div className="hero-in">
-        <span className="badge a-up" style={{ '--d': '.1s' }}><span className="ping"></span>Advanced Training · Tirur, Malappuram</span>
+        <span className="badge a-up" style={{ '--d': '.1s' }}><span className="ping"></span>PREMIUM OUTSOURCING</span>
         <h1>
-          <span className="line a-up" style={{ '--d': '.25s' }}>Build Your</span>
-          <span className="line a-up" style={{ '--d': '.4s' }}><span className="grad">Digital Dental</span></span>
-          <span className="line a-up" style={{ '--d': '.55s' }}>Career.</span>
+          <span className="line a-up" style={{ '--d': '.25s' }}>Precision Dental</span>
+          <span className="line a-up" style={{ '--d': '.4s' }}><span className="grad">CAD Design.</span></span>
+          <span className="line a-up" style={{ '--d': '.55s' }}>Delivered in Hours.</span>
         </h1>
         <p className="sub a-up" style={{ '--d': '.75s' }}>
-          Hands-on training in digital dentistry for dentists, dental technicians and students. Learn
-          CAD/CAM design, scanning and 3D printing from industry practitioners.
+          Dependable digital design for dental laboratories and dentists. Quick turnaround,
+          dedicated designers and consistent quality on every case.
         </p>
         <div className="cta a-up" style={{ '--d': '.95s' }}>
-          <a href="#contact" className="btn-red">Enquire About Courses <ArrowRight size={16} /></a>
-          <a href="#courses" className="btn-ghost">View Courses</a>
+          <a href="#contact" className="btn-red">Send a Case <ArrowRight size={16} /></a>
+          <a href="#contact" className="btn-ghost">Request a Quote</a>
         </div>
         <div className="stat-row">
-          <div className="stat a a-up" style={{ '--d': '1.15s' }}><Wrench /><div><small>Workshops</small><b>Hands-on</b></div></div>
-          <div className="stat b a-up" style={{ '--d': '1.3s' }}><GradCap /><div><small>Certified</small><b>Course Certificate</b></div></div>
-          <div className="stat c a-up" style={{ '--d': '1.45s' }}><Briefcase /><div><small>Placements</small><b>Career Support</b></div></div>
+          {HERO_STATS.map(([label, value], i) => (
+            <div className={'stat ' + 'abc'[i] + ' a-up'} key={label} style={{ '--d': 1.15 + i * 0.15 + 's' }}>
+              <Clock />
+              <div><small>{label}</small><b>{value}</b></div>
+            </div>
+          ))}
         </div>
       </div>
     </section>

@@ -7,8 +7,8 @@ export default function Workflow() {
     <section id="workflow" className="sec bd flow">
       <div className="wrap">
         <div className="head reveal" ref={a} style={{ marginBottom: 80 }}>
-          <div className="eyebrow">Learning Path</div>
-          <h2 style={{ marginBottom: 0 }}>Seamless Progression</h2>
+          <div className="eyebrow">How it works</div>
+          <h2 style={{ marginBottom: 0 }}>Seamless Integration</h2>
         </div>
         <div className="steps">
           <div className="line" />

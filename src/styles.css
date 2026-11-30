@@ -301,20 +301,6 @@ footer .logo-img{height:52px}
 .pre-tag{animation-delay:.9s}
 @media(max-width:520px){.pre-word{font-size:30px}}
 
-/* floating whatsapp */
-.wa-float{position:fixed;right:20px;bottom:20px;z-index:90;display:flex;align-items:center;gap:12px;opacity:0;transform:translateY(16px);animation:waIn .7s cubic-bezier(.2,.7,.2,1) 0s forwards;animation-play-state:paused}
-body.ready .wa-float{animation-play-state:running;animation-delay:.6s}
-@keyframes waIn{to{opacity:1;transform:none}}
-.wa-btn{position:relative;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 28px rgba(37,211,102,.45),0 2px 8px rgba(0,0,0,.4);transition:transform .3s,box-shadow .3s}
-.wa-float:hover .wa-btn{transform:scale(1.08);box-shadow:0 12px 36px rgba(37,211,102,.6),0 2px 8px rgba(0,0,0,.4)}
-.wa-pulse{position:absolute;inset:0;border-radius:50%;background:#25d366;opacity:.55;animation:waPulse 2.2s ease-out infinite;z-index:-1}
-@keyframes waPulse{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.7);opacity:0}}
-.wa-tip{padding:9px 16px;border-radius:999px;background:rgba(15,15,19,.92);border:1px solid rgba(255,255,255,.1);color:#fff;font-size:13px;font-weight:500;white-space:nowrap;backdrop-filter:blur(10px);opacity:0;transform:translateX(10px);transition:all .3s;pointer-events:none}
-.wa-float:hover .wa-tip{opacity:1;transform:none}
-.ci .ic.wa svg{display:block}
-.btn-red svg{flex-shrink:0}
-@media(max-width:520px){.wa-float{right:14px;bottom:14px}.wa-btn{width:56px;height:56px}.wa-tip{display:none}}
-@media(prefers-reduced-motion:reduce){.wa-pulse{animation:none}.wa-float{animation:none;opacity:1;transform:none}}
 
 /* footer - mobile layout: Courses | Company side by side, brand & contact full width */
 @media(max-width:767px){
@@ -413,4 +399,30 @@ header.solid{background:rgba(10,10,12,.88);border-bottom-color:rgba(255,255,255,
   .hero-pan:after{content:none}
   .hero{padding-bottom:calc(66vw + 28px)}
   .hero-bg:after{content:"";position:absolute;inset:auto 0 0 0;aspect-ratio:3/2;z-index:2;background:url(/images/hero-bg.png) center/cover no-repeat;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 24%);mask-image:linear-gradient(to bottom,transparent,#000 24%);pointer-events:none}
+}
+
+/* hero headline: each line stays on one line on phones */
+@media(max-width:639px){
+  .hero h1{font-size:clamp(28px,8.4vw,48px)}
+  .hero h1 .line{white-space:nowrap}
+}
+
+/* logo tagline: DESIGN CENTER with red rules, like the reference */
+.logo-text small{display:flex;align-items:center;gap:6px;margin-top:.2em;font-size:.34em;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#fff;white-space:nowrap;line-height:1;width:100%}
+.logo-text small:before,.logo-text small:after{content:"";flex:1;height:1.5px;min-width:6px;background:var(--r500);box-shadow:0 0 8px rgba(239,68,68,.6)}
+.logo-text small:before{display:none}
+
+/* stacked brand block: emblem / DIGIDENT / --- DESIGN CENTER --- (same layout as the reference) */
+.logo.brand{flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1;width:max-content}
+.logo.brand .logo-img{height:54px;width:auto;margin-bottom:6px}
+.logo.brand .logo-word{font-size:28px;font-weight:800;letter-spacing:.02em;line-height:1;color:#fff}
+.logo.brand .brand-sub{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:7px;font-size:8.5px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:#fff;line-height:1;white-space:nowrap}
+.logo.brand .brand-sub:before,.logo.brand .brand-sub:after{content:"";width:44px;height:1.5px;background:var(--r500);box-shadow:0 0 8px rgba(239,68,68,.6)}
+.logo.brand .brand-sub:after{margin-left:-.32em}
+@media(min-width:768px){.nav{height:112px}}
+@media(max-width:520px){
+  .logo.brand .logo-img{height:44px;margin-bottom:4px}
+  .logo.brand .logo-word{font-size:22px}
+  .logo.brand .brand-sub{font-size:7px;gap:7px;margin-top:5px}
+  .logo.brand .brand-sub:before,.logo.brand .brand-sub:after{width:30px}
 }

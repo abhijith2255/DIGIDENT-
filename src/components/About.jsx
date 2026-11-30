@@ -7,13 +7,13 @@ export default function About() {
     <section id="about" className="about">
       <div className="about-box reveal" ref={a}>
         <div className="about-img">
-          <img data-parallax src="/images/classroom.webp" alt="Students learning digital dentistry with an instructor" loading="lazy" />
+          <img data-parallax src="/images/classroom.webp" alt="Dental designer working on a restoration case" loading="lazy" />
         </div>
         <div className="about-txt">
           <div className="gl"><Globe size={24} /></div>
-          <h2>Kerala's Digital Dentistry Training Hub.</h2>
-          <p>Digident is a digital dentistry training institute in Tirur, Malappuram, offering advanced training that prepares you for the modern dental industry.</p>
-          <p>With hands-on classrooms, regular workshops and certified courses, we help dentists, technicians and students build real, job-ready digital skills with confidence.</p>
+          <h2>Global Reach. Local Focus.</h2>
+          <p>DIGIDENT DESIGN CENTER is a dental CAD/CAM design studio in Tirur, Kerala, creating precise digital designs for dental laboratories and dentists.</p>
+          <p>With deep design-software expertise and a steady focus on quality, we help practices scale their digital workflow without losing precision.</p>
         </div>
       </div>
     </section>

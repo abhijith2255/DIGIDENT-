@@ -10,7 +10,7 @@ export default function WhyUs() {
       <div className="why-row">
         <div className="reveal" ref={a}>
           <h2>Why DIGIDENT?</h2>
-          <p className="lead">We don't just teach software; we train you to be job-ready in a modern digital dental lab or clinic.</p>
+          <p className="lead">We do more than process files. We work alongside your lab as a dependable extension of your in-house team.</p>
           <div className="feats">
             {FEATURES.map(([t, d]) => (
               <div className="feat sr" key={t}>
@@ -22,11 +22,11 @@ export default function WhyUs() {
         </div>
         <div className="reveal" ref={b}>
           <div className="visual">
-            <img data-parallax src="/images/about.webp" alt="Students learning digital dentistry with a 3D tooth hologram" loading="lazy" />
+            <img data-parallax src="/images/about.webp" alt="Dental design team reviewing a 3D tooth model" loading="lazy" />
           </div>
           <div className="glass">
             <div className="icon-c"><GradCap /></div>
-            <div><h4>Certified Training</h4><p>Course completion certificate for every student.</p></div>
+            <div><h4>Confidential &amp; Secure</h4><p>Your files and patient data are handled with care.</p></div>
           </div>
         </div>
       </div>

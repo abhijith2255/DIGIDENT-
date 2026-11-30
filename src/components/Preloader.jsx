@@ -63,7 +63,7 @@ export default function Preloader() {
             <span key={i} className={i >= 4 ? 'red' : ''} style={{ '--i': i }}>{c}</span>
           ))}
         </div>
-        <div className="pre-tag">Digital Dentistry Training</div>
+        <div className="pre-tag">Design Center</div>
         <div className="pre-bar"><i style={{ width: pct + '%' }} /></div>
         <div className="pre-pct">{String(pct).padStart(3, '0')}</div>
       </div>
